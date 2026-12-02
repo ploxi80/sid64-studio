@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2254"/>
+      <stop offset="100%" stop-color="#0b0e24"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#68e8f8"/>
+      <stop offset="100%" stop-color="#f6d365"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="38" fill="url(#bg)"/>
+  <rect x="10" y="10" width="172" height="172" rx="30" fill="none" stroke="#6c7bff" stroke-width="4" opacity="0.7"/>
+  <rect x="24" y="24" width="28" height="4" rx="2" fill="#ff4d6d"/>
+  <rect x="55" y="24" width="28" height="4" rx="2" fill="#ff9f43"/>
+  <rect x="86" y="24" width="28" height="4" rx="2" fill="#f6d365"/>
+  <rect x="117" y="24" width="28" height="4" rx="2" fill="#7ae582"/>
+  <rect x="148" y="24" width="20" height="4" rx="2" fill="#68e8f8"/>
+  <rect x="24" y="38" width="144" height="84" rx="10" fill="#2c2169" stroke="#7c8cff" stroke-width="3"/>
+  <path d="M36 94 L50 94 L50 58 L70 58 L70 94 L86 94 L100 58 L114 94 L130 58 L130 94 L148 58 L158 94"
+        fill="none" stroke="url(#glow)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="156" text-anchor="middle" font-family="ui-monospace, monospace" font-weight="900" font-size="30" letter-spacing="2" fill="#eef2ff">SID64</text>
+  <text x="96" y="174" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="10" letter-spacing="3" fill="#68e8f8">STUDIO</text>
+</svg>

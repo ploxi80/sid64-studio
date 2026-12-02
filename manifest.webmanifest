@@ -1,0 +1,36 @@
+{
+  "name": "SID64 Studio — C64 SID Musikprogramm",
+  "short_name": "SID64 Studio",
+  "description": "Vollständiges C64 SID Musikstudio für Chromebooks mit Pattern-Sequencer, HD Piano Roll, Tracker, MOS 6581/8580 Synthesizer und WAV/MIDI-Export.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#0d1026",
+  "theme_color": "#161c42",
+  "lang": "de",
+  "categories": ["music", "entertainment", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "./index.html",
+      "accept": {
+        "application/json": [".sid64", ".sidproj"]
+      }
+    }
+  ]
+}
